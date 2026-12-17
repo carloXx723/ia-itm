@@ -1,0 +1,13 @@
+{
+  "classes": [
+    "incendio",
+    "sindesastre",
+    "tornado",
+    "tsunami",
+    "volcan"
+  ],
+  "image_size": [
+    128,
+    128
+  ]
+}

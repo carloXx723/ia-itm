@@ -1,0 +1,11 @@
+{
+  "schema_version": 2,
+  "classes": [
+    "brandon",
+    "desconocido",
+    "illia",
+    "pereira"
+  ],
+  "threshold": 0.8376432657241821,
+  "target_unknown_false_accept_rate": 0.05
+}
